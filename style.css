@@ -25,6 +25,7 @@ body {
 
 main{
     margin: auto;
+    max-width: 520px;
 }
 
 img{
