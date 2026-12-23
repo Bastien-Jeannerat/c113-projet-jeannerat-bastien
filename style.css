@@ -37,7 +37,7 @@ img{
 .header {
     max-width: 520px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 0.5rem;
