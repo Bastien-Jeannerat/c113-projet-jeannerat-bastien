@@ -8,9 +8,9 @@
 - Objectifs du site : Actualités du club, informations sur les équipes, classement et autres informations.
 
 ### Fonctionnalités prévues
-- Navigation : …
-- Sections principales : Accueil / Nos équipes / Calendrier et classement / Contact
-- Contenus proposés : …
+- Navigation : Menu présent sur les 4 pages, avec la page active mise en évidence
+- Sections principales : Accueil / Notre équipe / Calendrier des matchs et classement / Contact
+- Contenus proposés : Histoire du club, prochains matchs, actualités, joueurs, calendrier du deuxième tour, classement et contact
 
 ---
 
@@ -34,8 +34,8 @@
 ## 3. 🛠️ Outils et méthodologie
 
 ### Environnement de travail
-- IDE : …
-- Navigateurs de test : …
+- IDE : WebStorm
+- Navigateurs de test : Safari, Firefox et Edge
 - Versioning : Git + GitHub
 - Validation : Validator W3C, PageSpeed Insights, Wave
 
@@ -46,15 +46,15 @@
 
 ### Choix de design
 - Palette de couleurs :
-    - Couleur principale : `#XXXXXX` – …
-    - Couleur secondaire : `#XXXXXX` – …
-    - Couleur d’accent : `#XXXXXX` – …
-    - Couleur de texte : `#XXXXXX` – …
-    - Couleur de fond : `#XXXXXX` – …
-- Lien vers palette générée : …
+    - Couleur principale : `#258548` – vert, rappelle les couleurs du club
+    - Couleur secondaire : `#063921` – vert foncé
+    - Couleur d’accent : `#A3D977` – vert clair
+    - Couleur de texte : `#FFFFF` – blanc
+    - Couleur de fond : `#258548` – identique à la couleur principale
+- Lien vers palette générée : https://coolors.co/
 - Typographies :
-    - Titres : … (fichiers dans `/fonts`)
-    - Texte : … (fichiers dans `/fonts`)
+    - Titres : Roboto (fichiers dans `/fonts`)
+    - Texte : Roboto (fichiers dans `/fonts`)
 
 ---
 
