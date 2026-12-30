@@ -30,6 +30,11 @@ body {
     color: var(--texte );
 }
 
+h1, h2, h3 {
+    font-family: var(--police-titres), sans-serif;
+    font-weight: 700;
+}
+
 main{
     margin: auto;
     max-width: 520px;
