@@ -141,3 +141,25 @@ footer {
     font-size: 14px;
     color: var(--liens);
 }
+
+table {
+    width: 100%;
+    background-color: var(--texte);
+    color: var(--liens);
+    font-size: 1rem;
+}
+
+th, td {
+    padding: 0.5rem;
+    border: 1px solid var(--liens);
+    text-align: left;
+}
+
+th {
+    background-color: var(--liens);
+    color: var(--texte);
+}
+
+.notre-equipe {
+    background-color: var(--couleursupp);
+}
