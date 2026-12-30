@@ -21,6 +21,7 @@
 }
 
 body {
+    margin: 0;
     box-sizing: border-box;
     font-family: var(--police-texte), sans-serif;
     font-size: 1.2rem;
