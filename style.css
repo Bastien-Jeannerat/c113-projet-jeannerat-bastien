@@ -7,15 +7,22 @@
     src: url('fonts/roboto-v51-latin-regular.woff2') format('woff2');
 }
 :root {
-    --fond :#258548;
-    --texte : #FFFFFF;
-    --couleursupp : #A3D977;
-    --liens : #063921;
+    --fond: #258548;
+    --texte: #FFFFFF;
+    --couleursupp: #A3D977;
+    --liens: #063921;
+
+    --police-texte: Roboto, sans-serif;
+    --police-titres: Roboto, Arial, sans-serif;
+
+    --espace-petit: 0.5rem;
+    --espace-moyen: 1rem;
+    --espace-grand: 1.5rem;
 }
 
 body {
     box-sizing: border-box;
-    font-family: Roboto, sans-serif;
+    font-family: var(--police-texte), sans-serif;
     font-size: 1.2rem;
     font-weight: normal;
     line-height: 1.6;
@@ -40,8 +47,8 @@ img{
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    padding: 1rem 1.5rem;
+    gap: var(--espace-petit);
+    padding: var(--espace-moyen) var(--espace-grand);
     margin: 0 auto;
     font-weight: bold;
     text-decoration: none;
