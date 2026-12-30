@@ -40,6 +40,7 @@ main{
     margin: auto;
     max-width: 520px;
     text-align: left;
+    padding: 0 var(--espace-petit);
 }
 
 img{
