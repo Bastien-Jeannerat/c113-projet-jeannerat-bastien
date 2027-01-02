@@ -49,7 +49,7 @@
     - Couleur principale : `#258548` – vert, rappelle les couleurs du club
     - Couleur secondaire : `#063921` – vert foncé
     - Couleur d’accent : `#A3D977` – vert clair
-    - Couleur de texte : `#FFFFF` – blanc
+    - Couleur de texte : `#FFFFFF` – blanc
     - Couleur de fond : `#258548` – identique à la couleur principale
 - Lien vers palette générée : https://coolors.co/
 - Typographies :
