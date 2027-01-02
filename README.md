@@ -64,14 +64,14 @@
 - HTML Validator : résultat …
 - CSS Validator : résultat …
 - PageSpeed Insights :
-    - Performance : …/100
-    - Accessibilité : …/100
-    - Bonnes pratiques : …/100
-    - SEO : …/100
+    - Performance : 93/100
+    - Accessibilité : 100/100
+    - Bonnes pratiques : 100/100
+    - SEO : 91/100
 
 ### Compatibilité
-- Navigateurs testés : Chrome …, Firefox …, Safari …
-- Appareils testés : mobile, tablette, desktop
+- Navigateurs testés : Chrome, Firefox et Safari
+- Appareils testés : mobile et desktop
 
 ### Accessibilité
 - Attributs alt : ✅
@@ -95,7 +95,7 @@
 ### Proportion
 - Structure HTML : …% personnel / …% aidé
 - CSS : …% personnel / …% aidé
-- Responsive : …% personnel
+- Responsive : 85% personnel
 - Tests et validation : 100% personnel
 
 ---
